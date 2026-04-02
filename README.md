@@ -97,6 +97,4 @@ Buka http://localhost:8501
 - Boleh tambahkan support model fallback di `chat_bot.py`
 - Untuk production: gunakan env var untuk kredensial, non-hardcode
 
-## Lisensi
 
-MIT License
